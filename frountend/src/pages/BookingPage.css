@@ -1,0 +1,129 @@
+.booking-page {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  background-color: #f4f7fa;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(44, 62, 80, 0.15);
+}
+
+.movie-details {
+  display: flex;
+  gap: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(44, 62, 80, 0.1);
+  padding: 20px;
+  margin-bottom: 2rem;
+  border: 1px solid #dde6f0;
+  align-items: flex-start;
+}
+
+.movie-poster-container {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.movie-poster {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(44, 62, 80, 0.1);
+}
+
+.movie-description {
+  flex-grow: 1;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #566573;
+}
+
+.description {
+  margin-top: 1rem;
+}
+
+.booking-form {
+  width: 100%;
+}
+
+.seats-grid {
+  background-color: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.seat-row-label {
+  width: 24px;
+  font-weight: 700;
+  user-select: none;
+}
+
+.seat-button {
+  margin: 0 4px 4px 0;
+  background-color: #eee;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+  min-width: 30px;
+  color: #444;
+  font-weight: 600;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  user-select: none;
+}
+
+.seat-button.selected {
+  background-color: #1fd656;
+  border: 2px solid #1cc553;
+  color: #fff;
+}
+
+.seat-button:hover {
+  background-color: #b6eabb;
+}
+
+.btn-book-tickets {
+  background-color: #2980b9;
+  color: #ecf0f1;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 16px 45px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: box-shadow 0.35s ease, background-color 0.35s ease;
+  box-shadow: 0 10px 25px rgba(41, 128, 185, 0.4);
+  width: 100%;
+  display: block;
+  margin-top: 15px;
+}
+
+.btn-book-tickets:hover {
+  background-color: #2471a3;
+  box-shadow: 0 14px 35px rgba(36, 113, 163, 0.7);
+}
+
+.booking-popup {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #1fd656;
+  color: #202345;
+  padding: 15px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(31, 214, 86, 0.5);
+  font-weight: 700;
+  user-select: none;
+  z-index: 1000;
+}

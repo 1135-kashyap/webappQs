@@ -1,0 +1,119 @@
+.suggestion-card {
+  width: 180px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  overflow: hidden;
+  margin-right: 1.2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+.suggestion-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(252, 191, 73, 0.1), transparent);
+  transition: left 0.5s ease;
+  z-index: 1;
+}
+
+.suggestion-card:hover::before {
+  left: 100%;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(252, 191, 73, 0.2);
+  border-color: rgba(252, 191, 73, 0.3);
+}
+
+.suggestion-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.suggestion-card:hover .suggestion-img {
+  transform: scale(1.05);
+  filter: brightness(1.1) contrast(1.1);
+}
+
+.suggestion-info {
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 3;
+}
+
+.suggestion-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  line-height: 1.2;
+}
+
+.suggestion-title {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0.5rem 0.8rem;
+  line-height: 1.3;
+}
+
+.suggestion-info p {
+  font-size: 0.9rem;
+  margin: 0 0.5rem 0.8rem;
+  color: #fcbf49;
+  position: relative;
+  z-index: 3;
+  line-height: 1.4;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .suggestion-card {
+    width: 160px;
+  }
+  
+  .suggestion-img {
+    height: 200px;
+  }
+  
+  .suggestion-name {
+    font-size: 1rem;
+  }
+  
+  .suggestion-title {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .suggestion-card {
+    width: 150px;
+  }
+  
+  .suggestion-img {
+    height: 180px;
+  }
+  
+  .suggestion-info {
+    padding: 0.6rem;
+  }
+}
